@@ -1,5 +1,5 @@
 // Postorder // Bottom-Up DFS
-// Why Postorder?  we need to know both children's depths before calculating the current node's depth.
+// Why Postorder?  we need to know both children's depths before calculating the current node's depth.           // it's also possible to work with Preorder/Inorder, But in this scenerio Postorder is best
 // 104. Maximum Depth of Binary Tree  // leetcode
 
 
