@@ -1,0 +1,50 @@
+// Postorder // Bottom-Up DFS
+// Why Postorder?  we need to know both children's depths before calculating the current node's depth.
+// 104. Maximum Depth of Binary Tree  // leetcode
+
+
+
+#include <iostream>
+#include <algorithm>                 // max(),min(),sort()...
+using namespace std;
+
+struct TreeNode {
+    int val;
+    TreeNode* left;
+    TreeNode* right;
+
+    TreeNode(int x) {
+        val = x;
+        left = nullptr;
+        right = nullptr;
+    }
+};
+
+
+/*------------------------------------------------------------------*** Leetcode general solution-------------------------------------------------------------------*/
+class Solution {
+public:
+    int maxDepth(TreeNode* root) {
+        if (root == nullptr) {
+            return 0;
+        }
+        return 1 + max( maxDepth(root->left), maxDepth(root->right) );
+    }
+};
+/*--------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+
+
+int main() {
+    TreeNode* root = new TreeNode(3);
+
+    root->left = new TreeNode(9);
+    root->right = new TreeNode(20);
+    root->right->left = new TreeNode(15);
+    root->right->right = new TreeNode(7);
+
+    Solution obj;
+
+    cout << obj.maxDepth(root) << endl;
+
+    return 0;
+}
