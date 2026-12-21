@@ -85,5 +85,19 @@ void solve(){
 .....
 }
 
+/*-------------------------------------------------------------------------reference-----------------------------------------------------------------------------------*/
+
+  
+    void dfs(TreeNode* root, vector<int>& leaves) {                        vs            void dfs(TreeNode* root, vector<int>& leaves){...}
+        if (root == nullptr) {                                                           // it will give wrong answer
+            return                                                                       // each time new leaves will be created 
+        }                                                                                // but when it pass by reference then it will use prev leaves
+        if (root->left == nullptr && root->right == nullptr) {
+            leaves.push_back(root->val);
+            return;
+        }
+        dfs(root->left, leaves);
+        dfs(root->right, leaves);
+    }
 
 
