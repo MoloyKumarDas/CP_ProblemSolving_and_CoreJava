@@ -1,0 +1,15 @@
+// For leetcode: If the problem gives root = [10,5,-3,...], it generally uses level-order serialization(BFS)
+
+
+/*-------------------------------------------------- Leetcode 75 ------DFS----------------------------------------------------------------*/
+
+// 1448. Count Good Nodes in Binary Tree            // ** preorder dfs     // practice for clear understandings of recursion,passByValue & passByRefence
+// 437. Path Sum III                                // ***  
+// 1372. Longest ZigZag Path in a Binary Tree       // **** brain storming -implementation
+// 236. Lowest Common Ancestor of a Binary Tree     // ** little bit observation and then implementation  // not hard
+
+
+
+/*-------------------------------------------------- Leetcode 150 ------DFS----------------------------------------------------------------*/
+
+// 100. Same Tree                                    // * implementation
