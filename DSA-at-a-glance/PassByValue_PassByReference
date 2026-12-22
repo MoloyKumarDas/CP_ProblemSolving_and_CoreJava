@@ -1,0 +1,44 @@
+void change(int x) {                               //Pass by value     ***    // orginal unchanged   // canged locally
+    x = 10;
+}
+
+int main() {
+    int x = 4;
+
+    change(x);
+
+    cout << x << endl;                              // output: 4
+}
+
+
+
+void change(int& x) {                               // Pass by reference  ***  // chage happens on original value
+    x = 10;
+}
+
+int main() {
+    int x = 4;
+
+    change(x);
+
+    cout << x << endl;                                // output: 10
+}
+
+
+/*------------------------------------------------------------leetcode:1448:Count Good Nodes in Binary Tree---------------------------------------------------*/
+int dfs(TreeNode* root,int maxVal) {
+    if (root == nullptr)
+        return 0;
+
+    int count = 0;
+
+    if (root->val >= maxVal)
+        count++;
+
+    maxVal = max(maxVal,root->val);                  // locally changed // it will be distroyed when return to parent node
+
+    count += dfs(root->left,maxVal);                // after retuned,maxVal will be parent's maxVal, it's leaf maxVal will be distroyed
+    count += dfs(root->right,maxVal);
+
+    return count;
+}
