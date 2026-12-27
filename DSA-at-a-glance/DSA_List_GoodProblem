@@ -13,3 +13,10 @@
 /*-------------------------------------------------- Leetcode 150 ------DFS----------------------------------------------------------------*/
 
 // 100. Same Tree                                    // * implementation
+// 101. Symmetric Tree                               // * practice implementation
+// 112. Path Sum
+// 105. Construct Binary Tree from Preorder and Inorder Traversal            // ***** brain storming  // clear your understanding & implementation      
+                                                                                                    // https://youtu.be/PbPS460rbMo   -> understand the concept
+// 106. Construct Binary Tree from Inorder and Postorder Traversal           // ****
+// 129. Sum Root to Leaf Numbers                                             // *** practice // after this recursion will be more clear 
+
