@@ -18,5 +18,11 @@
 // 105. Construct Binary Tree from Preorder and Inorder Traversal            // ***** brain storming  // clear your understanding & implementation      
                                                                                                     // https://youtu.be/PbPS460rbMo   -> understand the concept
 // 106. Construct Binary Tree from Inorder and Postorder Traversal           // ****
-// 129. Sum Root to Leaf Numbers                                             // *** practice // after this recursion will be more clear 
+// 117. Populating Next Right Pointers in Each Node II                       // *** solve using BFS concept
+// 114. Flatten Binary Tree to Linked List                                   // ** understand the concept
+// 129. Sum Root to Leaf Numbers                                             // *** practice // after this, recursion will be more clear 
+// 173. Binary Search Tree Iterator                                          // ** practice this type of problem- multiple function implementation
+// 222. Count Complete Tree Nodes                                            // *** optimization
+
+
 
